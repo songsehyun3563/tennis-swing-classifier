@@ -1,0 +1,21 @@
+{
+  "_comment": "clip name -> original video it was cut from. Clips with the same value stay together in the train/val split.",
+  "friend1_forehand_01": "friend1_forehand_video",
+  "friend1_forehand_02": "friend1_forehand_video",
+  "friend1_forehand_03": "friend1_backhand_video",
+  "friend1_backhand_01": "friend1_backhand_video",
+  "friend1_backhand_02": "friend1_backhand_video",
+  "friend1_backhand_03": "friend1_forehand_video",
+  "friend1_serve_01": "friend1_serve_video1",
+  "friend1_serve_02": "friend1_serve_video2",
+  "friend1_serve_03": "friend1_serve_video3",
+  "friend2_forehand_01": "friend2_forehand_video_landscape",
+  "friend2_forehand_02": "friend2_forehand_video_landscape",
+  "friend2_forehand_03": "friend2_forehand_video_portrait",
+  "friend2_backhand_01": "friend2_backhand_video",
+  "friend2_backhand_02": "friend2_backhand_video",
+  "friend2_backhand_03": "friend2_backhand_video",
+  "friend2_serve_01": "friend2_serve_video",
+  "friend2_serve_02": "friend2_serve_video",
+  "friend2_serve_03": "friend2_serve_video"
+}

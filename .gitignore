@@ -1,0 +1,11 @@
+*.mp4
+*.MP4
+*.mov
+*.MOV
+data/raw_videos/
+results/_demo_tmp.mp4
+
+__pycache__/
+*.pyc
+
+submission/

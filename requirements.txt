@@ -1,0 +1,11 @@
+# Python 3.10
+numpy
+pandas
+matplotlib
+pillow
+opencv-python==4.11.0.86
+mediapipe==0.10.21
+protobuf==4.25.3
+torch
+scikit-learn
+viser
